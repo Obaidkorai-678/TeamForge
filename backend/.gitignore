@@ -1,0 +1,74 @@
+
+# ===================================
+# Environment Variables & Credentials
+# ===================================
+
+# Ignore actual environment files
+.env
+.env.*
+!.env.example
+
+# Firebase Admin SDK private credentials
+serviceAccountKey.json
+firebase-service-account.json
+*-firebase-adminsdk-*.json
+*service-account*.json
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ===================================
+# Dependencies
+# ===================================
+
+node_modules/
+
+# ===================================
+# Build & TypeScript Output
+# ===================================
+
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# ===================================
+# Logs
+# ===================================
+
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===================================
+# Cache & Temporary Files
+# ===================================
+
+.cache/
+.npm/
+tmp/
+temp/
+coverage/
+
+# ===================================
+# IDE & Editors
+# ===================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===================================
+# Operating System
+# ===================================
+
+.DS_Store
+Thumbs.db
+desktop.ini

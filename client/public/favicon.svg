@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="TeamForge">
+  <rect width="512" height="512" rx="112" fill="#0A0A0A"/>
+  <path fill="#FFFFFF" d="M112 224 L200 212 H392 V264 H300 V308 H348 V356 H164 V308 H212 V268 Q150 262 112 224 Z"/>
+  <path fill="#FBBF24" d="M352 100 Q358 130 388 136 Q358 142 352 172 Q346 142 316 136 Q346 130 352 100 Z"/>
+  <circle cx="296" cy="124" r="8" fill="#FDE68A"/>
+  <circle cx="400" cy="182" r="6" fill="#FDE68A"/>
+</svg>
