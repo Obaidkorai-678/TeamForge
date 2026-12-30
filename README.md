@@ -255,5 +255,4 @@ I started from the TeamSync MERN tutorial by [TechWithEmma](https://www.youtube.
 
 **Obaid Korai**
 [GitHub](https://github.com/Obaidkorai-678) · [LinkedIn](https://www.linkedin.com/in/obaid-korai-17380b3b8)
-# TeamForge
-A multi-tenant project management platform built with React, TypeScript, Node.js, Express, MongoDB, and Firebase Authentication. Features workspace management, role-based access control, project and task tracking, and analytics.
+
