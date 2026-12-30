@@ -5,6 +5,7 @@
 ### Run your team's work in one place.
 **A multi-tenant project management platform: separate workspaces, role-based access, task tracking and live analytics.**
 
+
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
@@ -29,13 +30,17 @@ It is a full-stack TypeScript app: a React client, an Express REST API, MongoDB 
 
 ## 📸 Screenshots
 
-| Dashboard | Task board |
-|---|---|
-| ![Dashboard](docs/screenshots/shot-dashboard.png) | ![Tasks](docs/screenshots/shot-task.png) |
+### 📊 Dashboard
 
-| Members & roles | Mobile |
-|---|---|
-| ![Members](docs/screenshots/shot-member.png) | ![Mobile](docs/screenshots/shot-mobile.png) |
+![Dashboard](docs/screenshots/shot-dashboard.png)
+
+### ✅ Task Board
+
+![Task Board](docs/screenshots/shot-task.png)
+
+### 👥 Members & Roles
+
+![Members & Roles](docs/screenshots/shot-member.png)
 
 ## ✨ Features
 
